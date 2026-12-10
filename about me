@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Portfolio of Sobana Durairaj, Senior .NET Full Stack Developer with 15+ years of enterprise application experience."
+  >
+  <title>Sobana Durairaj | Senior .NET Full Stack Developer</title>
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #101713;
+      --surface: #17211b;
+      --surface-raised: #1d2922;
+      --text: #f3f5ef;
+      --muted: #b0bcb2;
+      --accent: #c6f36b;
+      --border: rgba(235, 244, 233, 0.13);
+      --max-width: 1120px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 85px;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 80% 0%, rgba(198, 243, 107, 0.08), transparent 34rem),
+        var(--background);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .container {
+      width: min(var(--max-width), calc(100% - 2.5rem));
+      margin-inline: auto;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid var(--border);
+      background: rgba(16, 23, 19, 0.9);
+      backdrop-filter: blur(14px);
+    }
+
+    .nav {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-weight: 750;
+      text-decoration: none;
+      letter-spacing: -0.04em;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 0.92rem;
+      text-decoration: none;
+      transition: color 160ms ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 1px solid var(--border);
+      border-radius: 0.65rem;
+      padding: 0.55rem 0.75rem;
+      background: var(--surface);
+      color: var(--text);
+      font: inherit;
+      cursor: pointer;
+    }
+
+    .hero {
+      min-height: 650px;
+      display: grid;
+      align-items: center;
+      padding-block: 6rem;
+    }
+
+    .hero-content {
+      max-width: 850px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      width: 1.6rem;
+      height: 1px;
+      background: currentColor;
+      content: "";
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      max-width: 850px;
+      margin-block: 1.2rem;
+      font-size: clamp(2.8rem, 8vw, 6.4rem);
+      line-height: 0.99;
+      letter-spacing: -0.075em;
+    }
+
+    h1 span {
+      color: var(--accent);
+    }
+
+    .hero-copy {
+      max-width: 680px;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 2vw, 1.25rem);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-top: 2rem;
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      border: 1px solid var(--accent);
+      border-radius: 0.7rem;
+      padding: 0.7rem 1.1rem;
+      background: var(--accent);
+      color: #17200f;
+      font-weight: 750;
+      text-decoration: none;
+      transition: transform 160ms ease, background 160ms ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      background: #d5ff88;
+    }
+
+    .button-secondary {
+      border-color: var(--border);
+      background: transparent;
+      color: var(--text);
+    }
+
+    .button-secondary:hover {
+      background: var(--surface);
+    }
+
+    .hero-note {
+      margin-top: 2.3rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    section {
+      padding-block: 5.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-heading {
+      max-width: 680px;
+      margin-bottom: 2.2rem;
+    }
+
+    .section-heading h2 {
+      margin-block: 0.55rem;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      line-height: 1.1;
+      letter-spacing: -0.055em;
+    }
+
+    .section-heading p {
+      margin-bottom: 0;
+      color: var(--muted);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 2.5rem;
+    }
+
+    .about-copy p {
+      color: var(--muted);
+    }
+
+    .about-copy p:last-child {
+      margin-bottom: 0;
+    }
+
+    .strengths {
+      display: grid;
+      gap: 0.8rem;
+      align-content: start;
+    }
+
+    .strength {
+      border: 1px solid var(--border);
+      border-radius: 0.8rem;
+      padding: 1rem 1.1rem;
+      background: var(--surface);
+    }
+
+    .strength strong {
+      display: block;
+      margin-bottom: 0.15rem;
+    }
+
+    .strength span {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .skill-groups {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .skill-group,
+    .project-card,
+    .timeline-item {
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+      background: var(--surface);
+    }
+
+    .skill-group {
+      padding: 1.3rem;
+    }
+
+    .skill-group h3 {
+      margin-bottom: 0.8rem;
+      font-size: 1.05rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .tag {
+      display: inline-block;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.28rem 0.65rem;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      padding: 1.45rem;
+      transition: transform 180ms ease, border-color 180ms ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(198, 243, 107, 0.5);
+    }
+
+    .project-type {
+      margin-bottom: 0.6rem;
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 750;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .project-card h3 {
+      margin-bottom: 0.65rem;
+      font-size: 1.35rem;
+      letter-spacing: -0.025em;
+    }
+
+    .project-card p {
+      color: var(--muted);
+    }
+
+    .project-card ul {
+      display: grid;
+      gap: 0.45rem;
+      margin: 0 0 1.1rem;
+      padding-left: 1.2rem;
+      color: var(--muted);
+    }
+
+    .project-card li::marker {
+      color: var(--accent);
+    }
+
+    .project-card .tags {
+      margin-top: auto;
+      padding-top: 0.3rem;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 210px 1fr;
+      gap: 1.5rem;
+      padding: 1.4rem;
+    }
+
+    .timeline-date {
+      color: var(--accent);
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .timeline-item h3 {
+      margin-bottom: 0.25rem;
+    }
+
+    .timeline-item p {
+      margin-bottom: 0;
+      color: var(--muted);
+    }
+
+    .contact-panel {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      border: 1px solid var(--border);
+      border-radius: 1.2rem;
+      padding: clamp(1.5rem, 4vw, 2.5rem);
+      background:
+        radial-gradient(ellipse at 100% 0%, rgba(198, 243, 107, 0.12), transparent 22rem),
+        var(--surface);
+    }
+
+    .contact-panel h2 {
+      margin-bottom: 0.55rem;
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      letter-spacing: -0.05em;
+    }
+
+    .contact-panel p {
+      max-width: 540px;
+      margin-bottom: 0;
+      color: var(--muted);
+    }
+
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 1.2rem;
+    }
+
+    .social-links a {
+      color: var(--muted);
+      text-decoration-color: var(--accent);
+      text-underline-offset: 4px;
+    }
+
+    .social-links a:hover {
+      color: var(--accent);
+    }
+
+    footer {
+      padding-block: 1.7rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    @media (max-width: 760px) {
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 71px;
+        right: 1.25rem;
+        left: 1.25rem;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        border: 1px solid var(--border);
+        border-radius: 0.8rem;
+        padding: 0.5rem;
+        background: var(--surface);
+      }
+
+      .nav-links.is-open {
+        display: flex;
+      }
+
+      .nav-links a {
+        padding: 0.75rem;
+      }
+
+      .hero {
+        min-height: 570px;
+        padding-block: 4.5rem;
+      }
+
+      .about-grid,
+      .skill-groups,
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+      }
+
+      .contact-panel,
+      .footer-content {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">Sobana<span>.</span></a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        Menu
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">Senior .NET Full Stack Developer</p>
+        <h1>Building dependable software for <span>complex problems.</span></h1>
+        <p class="hero-copy">
+          I’m Sobana Durairaj, a senior software developer with 15+ years of
+          experience building and modernizing enterprise applications across
+          healthcare, financial services, aviation, insurance, publishing,
+          automotive, and government.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="#contact">Get in touch</a>
+        </div>
+
+        <p class="hero-note">
+          .NET · C# · ASP.NET Core · Azure · SQL Server · Angular
+        </p>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">About me</p>
+          <h2>Experience grounded in problem-solving.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              I’m a Senior .NET Developer with over 15 years of experience
+              designing, developing, and supporting enterprise applications
+              using Microsoft technologies. My work spans the full software
+              development lifecycle—from requirements and architecture to
+              testing, deployment, and production support.
+            </p>
+            <p>
+              My technical background includes C#, ASP.NET Core, ASP.NET MVC,
+              Web API, Entity Framework Core, SQL Server, and Angular. I’ve
+              worked with microservices, domain-centric and N-tier architectures,
+              cloud migrations, and event-driven applications using Kafka.
+            </p>
+            <p>
+              I enjoy taking ownership of challenging technical issues,
+              identifying root causes, and delivering solutions designed to be
+              scalable, maintainable, and reliable. I value clear collaboration,
+              thoughtful engineering, and strong code quality.
+            </p>
+          </div>
+
+          <div class="strengths" aria-label="Professional strengths">
+            <div class="strength">
+              <strong>Enterprise application delivery</strong>
+              <span>Full SDLC experience, from design through production support.</span>
+            </div>
+            <div class="strength">
+              <strong>Cloud and modernization</strong>
+              <span>Azure services, CI/CD, Docker, Kubernetes, and migration work.</span>
+            </div>
+            <div class="strength">
+              <strong>Technical leadership</strong>
+              <span>Code reviews, team guidance, and cross-functional collaboration.</span>
+            </div>
+            <div class="strength">
+              <strong>Complex problem-solving</strong>
+              <span>Production troubleshooting, root-cause analysis, and performance work.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Technical skills</p>
+          <h2>Tools I use to deliver solutions.</h2>
+          <p>
+            A broad full-stack toolkit, with deep experience in Microsoft
+            technologies and enterprise application development.
+          </p>
+        </div>
+
+        <div class="skill-groups">
+          <article class="skill-group">
+            <h3>Backend & APIs</h3>
+            <div class="tags">
+              <span class="tag">C#</span>
+              <span class="tag">VB.NET</span>
+              <span class="tag">.NET Framework</span>
+              <span class="tag">.NET 8</span>
+              <span class="tag">ASP.NET Core</span>
+              <span class="tag">ASP.NET MVC</span>
+              <span class="tag">WCF</span>
+              <span class="tag">WPF</span>
+              <span class="tag">Web API</span>
+              <span class="tag">Entity Framework Core</span>
+              <span class="tag">Dapper</span>
+              <span class="tag">LINQ</span>
+              <span class="tag">REST</span>
+            </div>
+          </article>
+
+          <article class="skill-group">
+            <h3>Frontend</h3>
+            <div class="tags">
+              <span class="tag">Angular</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">RxJS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Bootstrap</span>
+              <span class="tag">jQuery</span>
+              <span class="tag">AJAX</span>
+            </div>
+          </article>
+
+          <article class="skill-group">
+            <h3>Cloud & DevOps</h3>
+            <div class="tags">
+              <span class="tag">Microsoft Azure</span>
+              <span class="tag">AZ-204</span>
+              <span class="tag">Azure DevOps</span>
+              <span class="tag">Azure Functions</span>
+              <span class="tag">Key Vault</span>
+              <span class="tag">Blob Storage</span>
+              <span class="tag">Redis Cache</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Kubernetes</span>
+              <span class="tag">Jenkins</span>
+              <span class="tag">TFS</span>
+            </div>
+          </article>
+
+          <article class="skill-group">
+            <h3>Data, messaging & quality</h3>
+            <div class="tags">
+              <span class="tag">SQL Server</span>
+              <span class="tag">Oracle</span>
+              <span class="tag">Apache Kafka</span>
+              <span class="tag">HL7 / FHIR</span>
+              <span class="tag">HIPAA</span>
+              <span class="tag">OAuth 2.0</span>
+              <span class="tag">JWT</span>
+              <span class="tag">NUnit</span>
+              <span class="tag">xUnit</span>
+            </div>
+          </article>
+
+          <article class="skill-group">
+            <h3>Certifications</h3>
+            <div class="tags">
+              <span class="tag">Microsoft Certified: Azure Developer Associate (AZ-204)</span>
+              <span class="tag">AI Fluency Framework &amp; Foundations — Certificate of Completion</span>
+            </div>
+          </article>
+
+          <article class="skill-group">
+            <h3>Leadership & delivery</h3>
+            <div class="tags">
+              <span class="tag">Agile / Scrum</span>
+              <span class="tag">Team leadership</span>
+              <span class="tag">Code reviews</span>
+              <span class="tag">Root-cause analysis</span>
+              <span class="tag">Production support</span>
+              <span class="tag">Metrics &amp; defect tracking</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2>Projects and problem spaces.</h2>
+          <p>
+            Selected examples from professional experience across healthcare,
+            financial services, government, aviation, insurance, publishing,
+            automotive, and investment systems.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <p class="project-type">Healthcare · Claims & payments</p>
+            <h3>Healthcare Claim Validation Platform</h3>
+            <p>
+              A web-based platform for validating healthcare claims, supporting
+              adjudication, funding calculations, and provider payment processing.
+            </p>
+            <ul>
+              <li>Built .NET APIs and background services for claim workflows.</li>
+              <li>Integrated EHR, eligibility, healthcare data, and payment APIs.</li>
+              <li>Applied HL7 FHIR and HIPAA-aware engineering practices.</li>
+              <li>Worked with EDI X12 transactions and SQL Server tuning.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">.NET 8</span>
+              <span class="tag">ASP.NET Core</span>
+              <span class="tag">SQL Server</span>
+              <span class="tag">Azure</span>
+              <span class="tag">FHIR / HL7</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <p class="project-type">Financial services · Event-driven systems</p>
+            <h3>Securities &amp; Order Integration</h3>
+            <p>
+              An event-driven integration solution for securities, tax lots,
+              portfolios, and orders using asynchronous messaging.
+            </p>
+            <ul>
+              <li>Developed ASP.NET Core APIs and Kafka producers and consumers.</li>
+              <li>Created background services for asynchronous order processing.</li>
+              <li>Built Angular interfaces for portfolio and order data.</li>
+              <li>Supported containerized delivery and technical code reviews.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">.NET 8</span>
+              <span class="tag">Kafka</span>
+              <span class="tag">Angular</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Kubernetes</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <p class="project-type">Public sector · Human services</p>
+            <h3>Service &amp; Provider Management</h3>
+            <p>
+              A web application supporting provider, site, program, consumer,
+              referral, ticket, and service-management workflows.
+            </p>
+            <ul>
+              <li>Developed full-stack features using ASP.NET Core and Angular.</li>
+              <li>Automated data import using scheduled processing services.</li>
+              <li>Integrated HL7 messages with EHR-related systems.</li>
+              <li>Contributed accessible interfaces and reporting capabilities.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">ASP.NET Core</span>
+              <span class="tag">Angular</span>
+              <span class="tag">SQL Server</span>
+              <span class="tag">HL7</span>
+              <span class="tag">Azure</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <p class="project-type">Public sector · Clinical workflows</p>
+            <h3>Client Admission &amp; Discharge System</h3>
+            <p>
+              An application supporting client registration, clinical and
+              financial information, and admission and discharge workflows.
+            </p>
+            <ul>
+              <li>Enhanced MVC workflows and SQL Server-backed features.</li>
+              <li>Improved exception logging, validation, and maintainability.</li>
+              <li>Contributed unit tests and participated in code reviews.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">C#</span>
+              <span class="tag">ASP.NET MVC</span>
+              <span class="tag">Entity Framework</span>
+              <span class="tag">SQL Server</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <p class="project-type">Government · Voter services</p>
+            <h3>Online Voter Application Processing</h3>
+            <p>
+              A platform supporting online and mail-in voter applications,
+              voter updates, and scheduled statewide reporting.
+            </p>
+            <ul>
+              <li>Developed MVC features and REST APIs for voter data.</li>
+              <li>Connected Angular applications with backend services.</li>
+              <li>Created enhancement designs and flow diagrams.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">ASP.NET MVC</span>
+              <span class="tag">C#</span>
+              <span class="tag">Web API</span>
+              <span class="tag">Angular</span>
+              <span class="tag">SQL Server</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <p class="project-type">Financial services · Investment tools</p>
+            <h3>Investment Screening &amp; Management</h3>
+            <p>
+              Investment tools that help advisors search funds, save search
+              criteria, review asset values, and manage investment allocations.
+            </p>
+            <ul>
+              <li>Delivered ASP.NET MVC features using N-tier architecture.</li>
+              <li>Built database-backed APIs and dynamic interfaces.</li>
+              <li>Supported Azure deployment, migration, and CI/CD work.</li>
+              <li>Worked with cloud storage, queues, and scheduled services.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">C#</span>
+              <span class="tag">ASP.NET MVC</span>
+              <span class="tag">SQL Server</span>
+              <span class="tag">Azure</span>
+              <span class="tag">Docker</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <p class="project-type">Aviation · Passenger systems</p>
+            <h3>PAX Management</h3>
+            <p>
+              Passenger management application developed and supported using
+              ASP.NET MVC, RESTful services, and SQL Server.
+            </p>
+            <ul>
+              <li>Developed REST services using Web API and C#.</li>
+              <li>Used AJAX client-side scripting and MVC 4.5.</li>
+              <li>Managed builds and deployments through TFS.</li>
+              <li>Developed SQL queries and stored procedures.</li>
+              <li>Supported project metrics, risks, and defect tracking.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">ASP.NET MVC</span>
+              <span class="tag">C#</span>
+              <span class="tag">Web API</span>
+              <span class="tag">SQL Server</span>
+              <span class="tag">TFS</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <p class="project-type">Aviation · Loyalty administration</p>
+            <h3>Miles Administration</h3>
+            <p>
+              A loyalty administration application developed and supported using
+              ASP.NET MVC, C#, Web API, and SQL Server.
+            </p>
+            <ul>
+              <li>Developed and enhanced ASP.NET MVC application features.</li>
+              <li>Performed unit testing and system integration testing.</li>
+              <li>Documented test results and supported application stability.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">ASP.NET MVC</span>
+              <span class="tag">C#</span>
+              <span class="tag">VB.NET</span>
+              <span class="tag">Web API</span>
+              <span class="tag">SQL Server</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <p class="project-type">Insurance · Application services</p>
+            <h3>Valor</h3>
+            <p>
+              Enterprise application enhancements involving C# services,
+              WCF integration, and responsive UI improvements.
+            </p>
+            <ul>
+              <li>Analyzed business requirements and implemented requested features.</li>
+              <li>Developed WCF services using C# and .NET.</li>
+              <li>Enhanced UI components using CSS and JavaScript.</li>
+              <li>Performed unit and system integration testing.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">C#</span>
+              <span class="tag">WCF</span>
+              <span class="tag">SQL Server</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <p class="project-type">Publishing · Legal technology</p>
+            <h3>CT-Assisted Filings</h3>
+            <p>
+              Business application supporting assisted filing workflows through
+              C#, WCF, WPF, and SQL Server technologies.
+            </p>
+            <ul>
+              <li>Analyzed requirements and implemented application functionality.</li>
+              <li>Developed WCF services and WPF components.</li>
+              <li>Enhanced user interfaces using CSS and JavaScript.</li>
+              <li>Performed unit and system integration testing.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">C#</span>
+              <span class="tag">WCF</span>
+              <span class="tag">WPF</span>
+              <span class="tag">SQL Server</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <p class="project-type">Automotive · Request tracking</p>
+            <h3>GRTS — Global Request Tracking System</h3>
+            <p>
+              A global request-tracking application supporting business
+              requirements, testing, reporting, and application maintenance.
+            </p>
+            <ul>
+              <li>Analyzed business requirements and translated them into features.</li>
+              <li>Performed unit and system integration testing.</li>
+              <li>Prepared weekly status reports for project stakeholders.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">ASP.NET</span>
+              <span class="tag">C#</span>
+              <span class="tag">MVP</span>
+              <span class="tag">SQL Server</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <p class="project-type">Automotive · Human resources</p>
+            <h3>HR-Support</h3>
+            <p>
+              Human resources support application providing incident resolution,
+              priority-based production support, and deployment assistance.
+            </p>
+            <ul>
+              <li>Performed unit and system integration testing.</li>
+              <li>Resolved priority-based production support tickets.</li>
+              <li>Participated in application deployment activities.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">ASP.NET</span>
+              <span class="tag">C#</span>
+              <span class="tag">SQL Server</span>
+              <span class="tag">Production Support</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2>Professional experience.</h2>
+          <p>
+            Selected roles and project work across enterprise, public sector,
+            aviation, insurance, publishing, automotive, and financial domains.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">April 2022 – July 2024</div>
+            <div>
+              <h3>Senior .NET Full Stack Developer</h3>
+              <p>
+                Delivered investment-system integrations using .NET, Kafka,
+                Angular, Azure pipelines, Docker, and Kubernetes. Contributed
+                technical guidance and code reviews.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">October 2021 – April 2022</div>
+            <div>
+              <h3>Senior .NET Full Stack Developer</h3>
+              <p>
+                Built and enhanced human-services application workflows using
+                ASP.NET Core, Angular, SQL Server, Azure, and healthcare
+                interoperability technologies.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">January 2021 – September 2021</div>
+            <div>
+              <h3>Senior .NET Full Stack Developer</h3>
+              <p>
+                Developed and supported clinical registration, admission, and
+                discharge workflows, with a focus on maintainability,
+                database functionality, and application quality.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">June 2020 – January 2021</div>
+            <div>
+              <h3>Senior .NET Full Stack Developer</h3>
+              <p>
+                Contributed to voter application processing, REST API
+                integration, scheduled reporting, and application enhancements.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">March 2019 – May 2020</div>
+            <div>
+              <h3>Senior .NET Full Stack Developer</h3>
+              <p>
+                Developed investment screening and investment-management
+                applications and supported Azure cloud services, database
+                migration, and CI/CD work.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">January 2015 – April 2016</div>
+            <div>
+              <h3>.NET Lead Developer — PAX Management</h3>
+              <p>
+                Developed and supported an ASP.NET MVC passenger management
+                application using RESTful Web API, C#, AJAX, TFS, and SQL Server.
+                Managed risks, project metrics, defect tracking, and application
+                configuration.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">April 2013 – December 2014</div>
+            <div>
+              <h3>.NET Lead Developer — Miles Administration</h3>
+              <p>
+                Developed and supported loyalty administration applications using
+                ASP.NET MVC, C#, VB.NET, Web API, and SQL Server, including unit
+                and system integration testing.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">June 2012 – March 2013</div>
+            <div>
+              <h3>.NET Lead Developer — Valor</h3>
+              <p>
+                Developed C# and WCF services and enhanced web interfaces,
+                including JavaScript and CSS, while performing unit and
+                integration testing.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">October 2011 – April 2012</div>
+            <div>
+              <h3>.NET Lead Developer — CT-Assisted Filings</h3>
+              <p>
+                Developed C#, WCF, WPF, CSS, and JavaScript application
+                functionality and completed unit and system integration testing.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">April 2010 – September 2011</div>
+            <div>
+              <h3>Software Developer — GRTS</h3>
+              <p>
+                Supported the Global Request Tracking System, completed unit and
+                integration testing, and provided stakeholder status reporting.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-date">April 2007 – March 2010</div>
+            <div>
+              <h3>Software Developer — HR-Support</h3>
+              <p>
+                Supported HR applications, resolved priority-based production
+                tickets, and participated in testing and deployment activities.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-panel">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Let’s talk about building something reliable.</h2>
+            <p>
+              Reach out to discuss .NET development, enterprise application
+              modernization, cloud solutions, or potential opportunities.
+            </p>
+
+            <div class="social-links">
+              <a
+                href="https://www.linkedin.com/in/sobana-durairaj-869aaa180/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                LinkedIn
+              </a>
+              <a
+                href="https://github.com/sobisundars2008-ctrl"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+            </div>
+          </div>
+
+          <a class="button" href="mailto:sobisundars2008@gmail.com">
+            Email me <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <span>© <span id="year"></span> Sobana Durairaj</span>
+      <span>Senior .NET Full Stack Developer</span>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelector(".nav-links");
+
+    menuButton.addEventListener("click", () => {
+      const isExpanded = menuButton.getAttribute("aria-expanded") === "true";
+      menuButton.setAttribute("aria-expanded", String(!isExpanded));
+      navLinks.classList.toggle("is-open", !isExpanded);
+    });
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("is-open");
+        menuButton.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    document.querySelector("#year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
